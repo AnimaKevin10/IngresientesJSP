@@ -1,0 +1,107 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    margin: 0;
+    background: #f4f6f8;
+}
+
+header {
+    background: #1f1f1f;
+    color: white;
+    padding: 15px 30px;
+    font-size: 18px;
+}
+
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+/* FORMULARIO */
+.form-card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+}
+
+.form-card input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.form-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-cancel {
+    background: #222;
+    color: white;
+    border: none;
+    padding: 10px;
+    flex: 1;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn-save {
+    background: #18c29c;
+    color: white;
+    border: none;
+    padding: 10px;
+    flex: 1;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* LISTA */
+.list-card {
+    background: white;
+    border-radius: 8px;
+}
+
+.item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.item:last-child {
+    border-bottom: none;
+}
+
+.badge {
+    background: #18c29c;
+    color: white;
+    border-radius: 50%;
+    width: 28px;
+    height: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 15px;
+}
+
+.item-left {
+    display: flex;
+    align-items: center;
+}
+
+.item-info small {
+    color: gray;
+}
+
+.icons span {
+    margin-left: 10px;
+    cursor: pointer;
+}
